@@ -388,7 +388,7 @@ ICON_OVERRIDES = {
     'StaffOrbofAhriUncooked': 'Cast_Echo_Spike.png',
     'StaffRedTroll': 'Trollstav.png',
     'StaffShield': 'Staff_of_Protection.png',
-    'StaffHeal': 'Staff_of_Protection.png',  # 0X_CustomItems — rip StaffShield icon for now
+    'StaffHeal': 'StaffHeal.png',  # 0X_CustomItems amber Staff of Mending icon
     'StaffSkeleton': 'Dead_Raiser.png',
     'StaffSpiritCaller': 'Spirit_Caller.png',
     'StaffSpiritCallerUncooked': 'Cast_Spirit_Caller.png',
