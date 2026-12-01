@@ -1692,6 +1692,12 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 848
     },
     {
+      "name": "Staff of Mending",
+      "cmd": "#staffheal",
+      "prefab": "StaffHeal",
+      "cost": 720
+    },
+    {
       "name": "Silver Sword",
       "cmd": "#swordsilver",
       "prefab": "SwordSilver",
@@ -3974,6 +3980,12 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#staffgreenroots",
       "prefab": "StaffGreenRoots",
       "cost": 1256
+    },
+    {
+      "name": "Staff of Mending",
+      "cmd": "#staffheal",
+      "prefab": "StaffHeal",
+      "cost": 720
     },
     {
       "name": "Staff of Frost",
