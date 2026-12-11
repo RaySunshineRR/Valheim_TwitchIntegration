@@ -2137,7 +2137,7 @@ def build_store(data: dict) -> dict:
     store: dict = {
         "meta": {
             "title": "Valheim Twitch Command Store",
-            "subtitle": "Copy a #command · paste in Twitch chat · Heim-Heim",
+            "subtitle": "Heim-Heim",
             "prefix": "#",
             "theme": "blue",
         },
