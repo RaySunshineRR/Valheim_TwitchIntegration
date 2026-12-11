@@ -233,12 +233,6 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Meadows"
     },
     {
-      "name": "Bat",
-      "cmd": "#bat",
-      "prefab": "Bat",
-      "cost": 2
-    },
-    {
       "name": "Boar",
       "cmd": "#boar",
       "prefab": "Boar",
@@ -267,12 +261,6 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#deerwhite",
       "prefab": "Deer_White",
       "cost": 4
-    },
-    {
-      "name": "Ghost",
-      "cmd": "#ghost",
-      "prefab": "Ghost",
-      "cost": 12
     },
     {
       "name": "Greyling",
@@ -321,6 +309,24 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Black Forest"
     },
     {
+      "name": "Bear",
+      "cmd": "#bear",
+      "prefab": "Bjorn",
+      "cost": 69
+    },
+    {
+      "name": "Kvastur",
+      "cmd": "#kvastur",
+      "prefab": "BogWitchKvastur",
+      "cost": 69
+    },
+    {
+      "name": "Ghost",
+      "cmd": "#ghost",
+      "prefab": "Ghost",
+      "cost": 12
+    },
+    {
       "name": "Ghost Void",
       "cmd": "#ghostvoid",
       "prefab": "Ghost_Void",
@@ -333,16 +339,10 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 8
     },
     {
-      "name": "Greydwarf Elite",
-      "cmd": "#greydwarfelite",
+      "name": "Greydwarf Brute",
+      "cmd": "#greydwarfbrute",
       "prefab": "Greydwarf_Elite",
       "cost": 21
-    },
-    {
-      "name": "Greydwarf Frozen",
-      "cmd": "#greydwarffrozen",
-      "prefab": "Greydwarf_Frozen",
-      "cost": 9
     },
     {
       "name": "Greydwarf Shaman",
@@ -351,14 +351,14 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 13
     },
     {
-      "name": "Greydwarf Shaman Frozen",
-      "cmd": "#greydwarfshamanfrozen",
-      "prefab": "Greydwarf_Shaman_Frozen",
-      "cost": 14
+      "name": "Brenna",
+      "cmd": "#brenna",
+      "prefab": "Skeleton_Hildir",
+      "cost": 132
     },
     {
-      "name": "Skeleton Poison",
-      "cmd": "#skeletonpoison",
+      "name": "Rancid Remains",
+      "cmd": "#rancidremains",
       "prefab": "Skeleton_Poison",
       "cost": 19
     },
@@ -397,20 +397,14 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 17
     },
     {
-      "name": "Blob Elite",
-      "cmd": "#blobelite",
+      "name": "Oozer",
+      "cmd": "#oozer",
       "prefab": "BlobElite",
       "cost": 25
     },
     {
-      "name": "Blob Frost",
-      "cmd": "#blobfrost",
-      "prefab": "BlobFrost",
-      "cost": 19
-    },
-    {
-      "name": "Blob Tar",
-      "cmd": "#blobtar",
+      "name": "Growth",
+      "cmd": "#growth",
       "prefab": "BlobTar",
       "cost": 21
     },
@@ -469,8 +463,20 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 22
     },
     {
+      "name": "Writhan",
+      "cmd": "#writhan",
+      "prefab": "Writhan",
+      "cost": 57
+    },
+    {
       "type": "section",
       "title": "Mountain"
+    },
+    {
+      "name": "Bat",
+      "cmd": "#bat",
+      "prefab": "Bat",
+      "cost": 2
     },
     {
       "name": "Fenring",
@@ -479,20 +485,20 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 47
     },
     {
-      "name": "Fenring Cultist",
-      "cmd": "#fenringcultist",
+      "name": "Cultist",
+      "cmd": "#cultist",
       "prefab": "Fenring_Cultist",
       "cost": 33
     },
     {
-      "name": "Fenring Cultist Hildir",
-      "cmd": "#fenringcultisthildir",
+      "name": "Geirrhafa",
+      "cmd": "#geirrhafa",
       "prefab": "Fenring_Cultist_Hildir",
       "cost": 108
     },
     {
-      "name": "Hatchling",
-      "cmd": "#hatchling",
+      "name": "Drake",
+      "cmd": "#drake",
       "prefab": "Hatchling",
       "cost": 25
     },
@@ -513,12 +519,6 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#stonegolem",
       "prefab": "StoneGolem",
       "cost": 87
-    },
-    {
-      "name": "Troll Frost",
-      "cmd": "#trollfrost",
-      "prefab": "TrollFrost",
-      "cost": 66
     },
     {
       "name": "Ulv",
@@ -549,8 +549,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 17
     },
     {
-      "name": "Goblin",
-      "cmd": "#goblin",
+      "name": "Fuling",
+      "cmd": "#fuling",
       "prefab": "Goblin",
       "cost": 33
     },
@@ -561,14 +561,14 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 33
     },
     {
-      "name": "Goblin Brute",
-      "cmd": "#goblinbrute",
+      "name": "Fuling Berserker",
+      "cmd": "#fulingberserker",
       "prefab": "GoblinBrute",
       "cost": 96
     },
     {
-      "name": "Goblin Brute Hildir",
-      "cmd": "#goblinbrutehildir",
+      "name": "Thungr",
+      "cmd": "#thungr",
       "prefab": "GoblinBrute_Hildir",
       "cost": 144
     },
@@ -580,19 +580,19 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Yagluth",
-      "cmd": "#goblinking",
+      "cmd": "#yagluth",
       "prefab": "GoblinKing",
       "cost": 540
     },
     {
-      "name": "Goblin Shaman",
-      "cmd": "#goblinshaman",
+      "name": "Fuling Shaman",
+      "cmd": "#fulingshaman",
       "prefab": "GoblinShaman",
       "cost": 29
     },
     {
-      "name": "Goblin Shaman Hildir",
-      "cmd": "#goblinshamanhildir",
+      "name": "Zil",
+      "cmd": "#zil",
       "prefab": "GoblinShaman_Hildir",
       "cost": 96
     },
@@ -625,8 +625,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 3
     },
     {
-      "name": "Dverger",
-      "cmd": "#dverger",
+      "name": "Dvergr Rogue",
+      "cmd": "#dvergrrogue",
       "prefab": "Dverger",
       "cost": 57
     },
@@ -637,14 +637,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 57
     },
     {
-      "name": "Dverger Ashlands",
-      "cmd": "#dvergerashlands",
-      "prefab": "DvergerAshlands",
-      "cost": 66
-    },
-    {
-      "name": "Dverger Mage",
-      "cmd": "#dvergermage",
+      "name": "Dvergr Mage",
+      "cmd": "#dvergrmage",
       "prefab": "DvergerMage",
       "cost": 60
     },
@@ -697,8 +691,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 11
     },
     {
-      "name": "Seeker Brute",
-      "cmd": "#seekerbrute",
+      "name": "Seeker Soldier",
+      "cmd": "#seekersoldier",
       "prefab": "SeekerBrute",
       "cost": 132
     },
@@ -731,44 +725,38 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 27
     },
     {
-      "name": "Blob Lava",
-      "cmd": "#bloblava",
+      "name": "Lava Blob",
+      "cmd": "#lavablob",
       "prefab": "BlobLava",
       "cost": 51
     },
     {
-      "name": "Blob Mork",
-      "cmd": "#blobmork",
-      "prefab": "BlobMork",
-      "cost": 54
-    },
-    {
-      "name": "Bonemaw Serpent",
-      "cmd": "#bonemawserpent",
+      "name": "Bonemaw",
+      "cmd": "#bonemaw",
       "prefab": "BonemawSerpent",
       "cost": 120
     },
     {
-      "name": "Charred Archer",
-      "cmd": "#charredarcher",
+      "name": "Charred Marksman",
+      "cmd": "#charredmarksman",
       "prefab": "Charred_Archer",
       "cost": 39
     },
     {
-      "name": "Charred Mage",
-      "cmd": "#charredmage",
+      "name": "Charred Warlock",
+      "cmd": "#charredwarlock",
       "prefab": "Charred_Mage",
       "cost": 69
     },
     {
-      "name": "Charred Melee",
-      "cmd": "#charredmelee",
+      "name": "Charred Warrior",
+      "cmd": "#charredwarrior",
       "prefab": "Charred_Melee",
       "cost": 66
     },
     {
-      "name": "Charred Melee Dyrnwyn",
-      "cmd": "#charredmeleedyrnwyn",
+      "name": "Lord Reto",
+      "cmd": "#lordreto",
       "prefab": "Charred_Melee_Dyrnwyn",
       "cost": 81
     },
@@ -783,6 +771,12 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#charredtwitchersummoned",
       "prefab": "Charred_Twitcher_Summoned",
       "cost": 42
+    },
+    {
+      "name": "Ashlands Dvergr",
+      "cmd": "#ashlandsdvergr",
+      "prefab": "DvergerAshlands",
+      "cost": 66
     },
     {
       "name": "Fader",
@@ -913,16 +907,40 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Deep North"
     },
     {
-      "name": "Bjorn",
-      "cmd": "#bjorn",
-      "prefab": "Bjorn",
-      "cost": 69
+      "name": "Frost Blob",
+      "cmd": "#frostblob",
+      "prefab": "BlobFrost",
+      "cost": 19
     },
     {
-      "name": "Dverger Deep North",
-      "cmd": "#dvergerdeepnorth",
+      "name": "Shapeless Pulp",
+      "cmd": "#shapelesspulp",
+      "prefab": "BlobMork",
+      "cost": 54
+    },
+    {
+      "name": "Tiny Pulp",
+      "cmd": "#tinypulp",
+      "prefab": "BlobMorkMini",
+      "cost": 21
+    },
+    {
+      "name": "Imprisoned Dvergr",
+      "cmd": "#imprisoneddvergr",
       "prefab": "DvergerDeepNorth",
       "cost": 72
+    },
+    {
+      "name": "Eyeless One",
+      "cmd": "#eyelessone",
+      "prefab": "ElakingMole",
+      "cost": 126
+    },
+    {
+      "name": "Fallen Warrior",
+      "cmd": "#fallenwarrior",
+      "prefab": "FallenWarrior",
+      "cost": 93
     },
     {
       "name": "Frost Wisp",
@@ -937,14 +955,26 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 30
     },
     {
-      "name": "Goblin Deep North",
-      "cmd": "#goblindeepnorth",
+      "name": "Captive Fuling",
+      "cmd": "#captivefuling",
       "prefab": "GoblinDeepNorth",
       "cost": 42
     },
     {
-      "name": "Jotun Warrior",
-      "cmd": "#jotunwarrior",
+      "name": "Greydwarf Frozen",
+      "cmd": "#greydwarffrozen",
+      "prefab": "Greydwarf_Frozen",
+      "cost": 9
+    },
+    {
+      "name": "Greydwarf Shaman Frozen",
+      "cmd": "#greydwarfshamanfrozen",
+      "prefab": "Greydwarf_Shaman_Frozen",
+      "cost": 14
+    },
+    {
+      "name": "Krigen",
+      "cmd": "#krigen",
       "prefab": "JotunWarrior",
       "cost": 132
     },
@@ -961,8 +991,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 144
     },
     {
-      "name": "Jotun Witch",
-      "cmd": "#jotunwitch",
+      "name": "Hexen",
+      "cmd": "#hexen",
       "prefab": "JotunWitch",
       "cost": 120
     },
@@ -985,16 +1015,28 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 12
     },
     {
-      "name": "Seal Pup",
-      "cmd": "#sealpup",
+      "name": "Baby Seal",
+      "cmd": "#babyseal",
       "prefab": "Seal_Pup",
       "cost": 5
+    },
+    {
+      "name": "Shadow",
+      "cmd": "#shadow",
+      "prefab": "ShadowPerson",
+      "cost": 93
     },
     {
       "name": "Skeleton Deep North",
       "cmd": "#skeletondeepnorth",
       "prefab": "Skeleton_DeepNorth",
       "cost": 24
+    },
+    {
+      "name": "Gammeltroll",
+      "cmd": "#gammeltroll",
+      "prefab": "TrollFrost",
+      "cost": 66
     },
     {
       "type": "section",
@@ -1013,12 +1055,6 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 300
     },
     {
-      "name": "Bog Witch Kvastur",
-      "cmd": "#bogwitchkvastur",
-      "prefab": "BogWitchKvastur",
-      "cost": 69
-    },
-    {
       "name": "Bonemass",
       "cmd": "#bonemass",
       "prefab": "Bonemass",
@@ -1026,7 +1062,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Moder",
-      "cmd": "#dragon",
+      "cmd": "#moder",
       "prefab": "Dragon",
       "cost": 450
     },
@@ -1043,8 +1079,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 360
     },
     {
-      "name": "Frozen King",
-      "cmd": "#frozenking",
+      "name": "Kall Fimbulbringer",
+      "cmd": "#kallfimbulbringer",
       "prefab": "FrozenKing",
       "cost": 480
     },
@@ -1062,13 +1098,13 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "The Elder",
-      "cmd": "#gdking",
+      "cmd": "#elder",
       "prefab": "gd_king",
       "cost": 270
     },
     {
       "name": "The Queen",
-      "cmd": "#seekerqueen",
+      "cmd": "#queen",
       "prefab": "SeekerQueen",
       "cost": 660
     }
@@ -8958,8 +8994,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1
     },
     {
-      "name": "Glow Worm",
-      "cmd": "#glowworm",
+      "name": "Luminous Larva",
+      "cmd": "#luminouslarva",
       "prefab": "GlowWorm",
       "cost": 92
     },
@@ -9878,8 +9914,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 39
     },
     {
-      "name": "Glow Worm",
-      "cmd": "#glowworm",
+      "name": "Luminous Larva",
+      "cmd": "#luminouslarva",
       "prefab": "GlowWorm",
       "cost": 92
     },
