@@ -2142,7 +2142,7 @@ def build_store(data: dict) -> dict:
         "quick": [
             {
                 "type": "help",
-                "text": "Streamer favourites first. Full lists live in the other tabs. Materials default ×10 (e.g. #silver → 10, cost ×10) · override with #silver 50 · arrows default to 10 · stack-capped.",
+                "text": "Streamer favourites first. Full lists live in the other tabs. Materials default ×10 (e.g. #silver → 10, cost ×10) · override with #silver 50 · arrows default to 25 · stack-capped.",
             },
             {"type": "section", "title": "Chat basics"},
             {"name": "Visit", "cmd": "#visit", "desc": "Spawn your named Greyling"},

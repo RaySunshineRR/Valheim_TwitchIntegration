@@ -11,7 +11,7 @@ window.VALHEIM_TWITCH_STORE = {
   "quick": [
     {
       "type": "help",
-      "text": "Streamer favourites first. Full lists live in the other tabs. Materials default ×10 (e.g. #silver → 10, cost ×10) · override with #silver 50 · arrows default to 10 · stack-capped."
+      "text": "Streamer favourites first. Full lists live in the other tabs. Materials default ×10 (e.g. #silver → 10, cost ×10) · override with #silver 50 · arrows default to 25 · stack-capped."
     },
     {
       "type": "section",
@@ -180,11 +180,11 @@ window.VALHEIM_TWITCH_STORE = {
       "desc": "Stamina up"
     },
     {
-      "name": "Fire Arrow x10",
+      "name": "Fire Arrow x25",
       "cmd": "#arrowfire",
       "prefab": "ArrowFire",
-      "cost": 4,
-      "amount": 10,
+      "cost": 10,
+      "amount": 25,
       "desc": "Ranged spice"
     },
     {
@@ -233,12 +233,6 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Meadows"
     },
     {
-      "name": "Bat",
-      "cmd": "#bat",
-      "prefab": "Bat",
-      "cost": 2
-    },
-    {
       "name": "Boar",
       "cmd": "#boar",
       "prefab": "Boar",
@@ -267,12 +261,6 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#deerwhite",
       "prefab": "Deer_White",
       "cost": 4
-    },
-    {
-      "name": "Ghost",
-      "cmd": "#ghost",
-      "prefab": "Ghost",
-      "cost": 12
     },
     {
       "name": "Greyling",
@@ -321,6 +309,24 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Black Forest"
     },
     {
+      "name": "Bjorn",
+      "cmd": "#bear",
+      "prefab": "Bjorn",
+      "cost": 69
+    },
+    {
+      "name": "Bog Witch Kvastur",
+      "cmd": "#kvastur",
+      "prefab": "BogWitchKvastur",
+      "cost": 69
+    },
+    {
+      "name": "Ghost",
+      "cmd": "#ghost",
+      "prefab": "Ghost",
+      "cost": 12
+    },
+    {
       "name": "Ghost Void",
       "cmd": "#ghostvoid",
       "prefab": "Ghost_Void",
@@ -334,15 +340,9 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Greydwarf Elite",
-      "cmd": "#greydwarfelite",
+      "cmd": "#greydwarfbrute",
       "prefab": "Greydwarf_Elite",
       "cost": 21
-    },
-    {
-      "name": "Greydwarf Frozen",
-      "cmd": "#greydwarffrozen",
-      "prefab": "Greydwarf_Frozen",
-      "cost": 9
     },
     {
       "name": "Greydwarf Shaman",
@@ -351,14 +351,14 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 13
     },
     {
-      "name": "Greydwarf Shaman Frozen",
-      "cmd": "#greydwarfshamanfrozen",
-      "prefab": "Greydwarf_Shaman_Frozen",
-      "cost": 14
+      "name": "Skeleton Hildir",
+      "cmd": "#brenna",
+      "prefab": "Skeleton_Hildir",
+      "cost": 132
     },
     {
       "name": "Skeleton Poison",
-      "cmd": "#skeletonpoison",
+      "cmd": "#rancidremains",
       "prefab": "Skeleton_Poison",
       "cost": 19
     },
@@ -398,19 +398,13 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Blob Elite",
-      "cmd": "#blobelite",
+      "cmd": "#oozer",
       "prefab": "BlobElite",
       "cost": 25
     },
     {
-      "name": "Blob Frost",
-      "cmd": "#blobfrost",
-      "prefab": "BlobFrost",
-      "cost": 19
-    },
-    {
       "name": "Blob Tar",
-      "cmd": "#blobtar",
+      "cmd": "#growth",
       "prefab": "BlobTar",
       "cost": 21
     },
@@ -469,8 +463,20 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 22
     },
     {
+      "name": "Writhan",
+      "cmd": "#writhan",
+      "prefab": "Writhan",
+      "cost": 57
+    },
+    {
       "type": "section",
       "title": "Mountain"
+    },
+    {
+      "name": "Bat",
+      "cmd": "#bat",
+      "prefab": "Bat",
+      "cost": 2
     },
     {
       "name": "Fenring",
@@ -480,19 +486,19 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Fenring Cultist",
-      "cmd": "#fenringcultist",
+      "cmd": "#cultist",
       "prefab": "Fenring_Cultist",
       "cost": 33
     },
     {
       "name": "Fenring Cultist Hildir",
-      "cmd": "#fenringcultisthildir",
+      "cmd": "#geirrhafa",
       "prefab": "Fenring_Cultist_Hildir",
       "cost": 108
     },
     {
       "name": "Hatchling",
-      "cmd": "#hatchling",
+      "cmd": "#drake",
       "prefab": "Hatchling",
       "cost": 25
     },
@@ -513,12 +519,6 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#stonegolem",
       "prefab": "StoneGolem",
       "cost": 87
-    },
-    {
-      "name": "Troll Frost",
-      "cmd": "#trollfrost",
-      "prefab": "TrollFrost",
-      "cost": 66
     },
     {
       "name": "Ulv",
@@ -550,7 +550,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Goblin",
-      "cmd": "#goblin",
+      "cmd": "#fuling",
       "prefab": "Goblin",
       "cost": 33
     },
@@ -562,13 +562,13 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Goblin Brute",
-      "cmd": "#goblinbrute",
+      "cmd": "#fulingberserker",
       "prefab": "GoblinBrute",
       "cost": 96
     },
     {
       "name": "Goblin Brute Hildir",
-      "cmd": "#goblinbrutehildir",
+      "cmd": "#thungr",
       "prefab": "GoblinBrute_Hildir",
       "cost": 144
     },
@@ -580,19 +580,19 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Yagluth",
-      "cmd": "#goblinking",
+      "cmd": "#yagluth",
       "prefab": "GoblinKing",
       "cost": 540
     },
     {
       "name": "Goblin Shaman",
-      "cmd": "#goblinshaman",
+      "cmd": "#fulingshaman",
       "prefab": "GoblinShaman",
       "cost": 29
     },
     {
       "name": "Goblin Shaman Hildir",
-      "cmd": "#goblinshamanhildir",
+      "cmd": "#zil",
       "prefab": "GoblinShaman_Hildir",
       "cost": 96
     },
@@ -626,7 +626,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Dverger",
-      "cmd": "#dverger",
+      "cmd": "#dvergrrogue",
       "prefab": "Dverger",
       "cost": 57
     },
@@ -637,14 +637,8 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 57
     },
     {
-      "name": "Dverger Ashlands",
-      "cmd": "#dvergerashlands",
-      "prefab": "DvergerAshlands",
-      "cost": 66
-    },
-    {
       "name": "Dverger Mage",
-      "cmd": "#dvergermage",
+      "cmd": "#dvergrmage",
       "prefab": "DvergerMage",
       "cost": 60
     },
@@ -698,7 +692,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Seeker Brute",
-      "cmd": "#seekerbrute",
+      "cmd": "#seekersoldier",
       "prefab": "SeekerBrute",
       "cost": 132
     },
@@ -732,43 +726,37 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Blob Lava",
-      "cmd": "#bloblava",
+      "cmd": "#lavablob",
       "prefab": "BlobLava",
       "cost": 51
     },
     {
-      "name": "Blob Mork",
-      "cmd": "#blobmork",
-      "prefab": "BlobMork",
-      "cost": 54
-    },
-    {
       "name": "Bonemaw Serpent",
-      "cmd": "#bonemawserpent",
+      "cmd": "#bonemaw",
       "prefab": "BonemawSerpent",
       "cost": 120
     },
     {
       "name": "Charred Archer",
-      "cmd": "#charredarcher",
+      "cmd": "#charredmarksman",
       "prefab": "Charred_Archer",
       "cost": 39
     },
     {
       "name": "Charred Mage",
-      "cmd": "#charredmage",
+      "cmd": "#charredwarlock",
       "prefab": "Charred_Mage",
       "cost": 69
     },
     {
       "name": "Charred Melee",
-      "cmd": "#charredmelee",
+      "cmd": "#charredwarrior",
       "prefab": "Charred_Melee",
       "cost": 66
     },
     {
       "name": "Charred Melee Dyrnwyn",
-      "cmd": "#charredmeleedyrnwyn",
+      "cmd": "#lordreto",
       "prefab": "Charred_Melee_Dyrnwyn",
       "cost": 81
     },
@@ -783,6 +771,12 @@ window.VALHEIM_TWITCH_STORE = {
       "cmd": "#charredtwitchersummoned",
       "prefab": "Charred_Twitcher_Summoned",
       "cost": 42
+    },
+    {
+      "name": "Dverger Ashlands",
+      "cmd": "#ashlandsdvergr",
+      "prefab": "DvergerAshlands",
+      "cost": 66
     },
     {
       "name": "Fader",
@@ -913,16 +907,40 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Deep North"
     },
     {
-      "name": "Bjorn",
-      "cmd": "#bjorn",
-      "prefab": "Bjorn",
-      "cost": 69
+      "name": "Blob Frost",
+      "cmd": "#frostblob",
+      "prefab": "BlobFrost",
+      "cost": 19
+    },
+    {
+      "name": "Blob Mork",
+      "cmd": "#shapelesspulp",
+      "prefab": "BlobMork",
+      "cost": 54
+    },
+    {
+      "name": "Blob Mork Mini",
+      "cmd": "#tinypulp",
+      "prefab": "BlobMorkMini",
+      "cost": 21
     },
     {
       "name": "Dverger Deep North",
-      "cmd": "#dvergerdeepnorth",
+      "cmd": "#imprisoneddvergr",
       "prefab": "DvergerDeepNorth",
       "cost": 72
+    },
+    {
+      "name": "Elaking Mole",
+      "cmd": "#eyelessone",
+      "prefab": "ElakingMole",
+      "cost": 126
+    },
+    {
+      "name": "Fallen Warrior",
+      "cmd": "#fallenwarrior",
+      "prefab": "FallenWarrior",
+      "cost": 93
     },
     {
       "name": "Frost Wisp",
@@ -938,13 +956,25 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Goblin Deep North",
-      "cmd": "#goblindeepnorth",
+      "cmd": "#captivefuling",
       "prefab": "GoblinDeepNorth",
       "cost": 42
     },
     {
+      "name": "Greydwarf Frozen",
+      "cmd": "#greydwarffrozen",
+      "prefab": "Greydwarf_Frozen",
+      "cost": 9
+    },
+    {
+      "name": "Greydwarf Shaman Frozen",
+      "cmd": "#greydwarfshamanfrozen",
+      "prefab": "Greydwarf_Shaman_Frozen",
+      "cost": 14
+    },
+    {
       "name": "Jotun Warrior",
-      "cmd": "#jotunwarrior",
+      "cmd": "#krigen",
       "prefab": "JotunWarrior",
       "cost": 132
     },
@@ -962,7 +992,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Jotun Witch",
-      "cmd": "#jotunwitch",
+      "cmd": "#hexen",
       "prefab": "JotunWitch",
       "cost": 120
     },
@@ -986,15 +1016,27 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Seal Pup",
-      "cmd": "#sealpup",
+      "cmd": "#babyseal",
       "prefab": "Seal_Pup",
       "cost": 5
+    },
+    {
+      "name": "Shadow Person",
+      "cmd": "#shadow",
+      "prefab": "ShadowPerson",
+      "cost": 93
     },
     {
       "name": "Skeleton Deep North",
       "cmd": "#skeletondeepnorth",
       "prefab": "Skeleton_DeepNorth",
       "cost": 24
+    },
+    {
+      "name": "Troll Frost",
+      "cmd": "#gammeltroll",
+      "prefab": "TrollFrost",
+      "cost": 66
     },
     {
       "type": "section",
@@ -1013,12 +1055,6 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 300
     },
     {
-      "name": "Bog Witch Kvastur",
-      "cmd": "#bogwitchkvastur",
-      "prefab": "BogWitchKvastur",
-      "cost": 69
-    },
-    {
       "name": "Bonemass",
       "cmd": "#bonemass",
       "prefab": "Bonemass",
@@ -1026,7 +1062,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Moder",
-      "cmd": "#dragon",
+      "cmd": "#moder",
       "prefab": "Dragon",
       "cost": 450
     },
@@ -1044,7 +1080,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Frozen King",
-      "cmd": "#frozenking",
+      "cmd": "#kallfimbulbringer",
       "prefab": "FrozenKing",
       "cost": 480
     },
@@ -1062,13 +1098,13 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "The Elder",
-      "cmd": "#gdking",
+      "cmd": "#elder",
       "prefab": "gd_king",
       "cost": 270
     },
     {
       "name": "The Queen",
-      "cmd": "#seekerqueen",
+      "cmd": "#queen",
       "prefab": "SeekerQueen",
       "cost": 660
     }
@@ -1087,18 +1123,18 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "T0 · Meadows"
     },
     {
-      "name": "Flint Arrow x10",
+      "name": "Flint Arrow x25",
       "cmd": "#arrowflint",
       "prefab": "ArrowFlint",
-      "cost": 1,
-      "amount": 10
+      "cost": 2,
+      "amount": 25
     },
     {
-      "name": "Wood Arrow x10",
+      "name": "Wood Arrow x25",
       "cmd": "#arrowwood",
       "prefab": "ArrowWood",
-      "cost": 1,
-      "amount": 10
+      "cost": 2,
+      "amount": 25
     },
     {
       "name": "Wood Atgeir",
@@ -1257,36 +1293,36 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1
     },
     {
-      "name": "Turret Bolt Wood x10",
+      "name": "Turret Bolt Wood x25",
       "cmd": "#turretboltwood",
       "prefab": "TurretBoltWood",
-      "cost": 1,
-      "amount": 10
+      "cost": 2,
+      "amount": 25
     },
     {
       "type": "section",
       "title": "T1 · Black Forest"
     },
     {
-      "name": "Blood Gold Arrow x10",
+      "name": "Blood Gold Arrow x25",
       "cmd": "#arrowbloodgold",
       "prefab": "ArrowBloodGold",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Bronze Arrow x10",
+      "name": "Bronze Arrow x25",
       "cmd": "#arrowbronze",
       "prefab": "ArrowBronze",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Fire Arrow x10",
+      "name": "Fire Arrow x25",
       "cmd": "#arrowfire",
       "prefab": "ArrowFire",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
       "name": "Bronze Atgeir",
@@ -1325,18 +1361,18 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 13
     },
     {
-      "name": "Bolt Blood Gold x10",
+      "name": "Bolt Blood Gold x25",
       "cmd": "#boltbloodgold",
       "prefab": "BoltBloodGold",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Bolt Bone x10",
+      "name": "Bolt Bone x25",
       "cmd": "#boltbone",
       "prefab": "BoltBone",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
       "name": "Fine Wood Bow",
@@ -1459,43 +1495,43 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 79
     },
     {
-      "name": "Turret Bolt x10",
+      "name": "Turret Bolt x25",
       "cmd": "#turretbolt",
       "prefab": "TurretBolt",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Turret Bolt Bloodgold x10",
+      "name": "Turret Bolt Bloodgold x25",
       "cmd": "#turretboltbloodgold",
       "prefab": "TurretBoltBloodgold",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Turret Bolt Bone x10",
+      "name": "Turret Bolt Bone x25",
       "cmd": "#turretboltbone",
       "prefab": "TurretBoltBone",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
       "type": "section",
       "title": "T2 · Swamp"
     },
     {
-      "name": "Iron Arrow x10",
+      "name": "Iron Arrow x25",
       "cmd": "#arrowiron",
       "prefab": "ArrowIron",
-      "cost": 6,
-      "amount": 10
+      "cost": 15,
+      "amount": 25
     },
     {
-      "name": "Poison Arrow x10",
+      "name": "Poison Arrow x25",
       "cmd": "#arrowpoison",
       "prefab": "ArrowPoison",
-      "cost": 6,
-      "amount": 10
+      "cost": 15,
+      "amount": 25
     },
     {
       "name": "Iron Atgeir",
@@ -1516,11 +1552,11 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 847
     },
     {
-      "name": "Bolt Iron x10",
+      "name": "Bolt Iron x25",
       "cmd": "#boltiron",
       "prefab": "BoltIron",
-      "cost": 6,
-      "amount": 10
+      "cost": 15,
+      "amount": 25
     },
     {
       "name": "Bomb Blob Poison",
@@ -1623,25 +1659,25 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "T3 · Mountain"
     },
     {
-      "name": "Frost Arrow x10",
+      "name": "Frost Arrow x25",
       "cmd": "#arrowfrost",
       "prefab": "ArrowFrost",
-      "cost": 8,
-      "amount": 10
+      "cost": 20,
+      "amount": 25
     },
     {
-      "name": "Obsidian Arrow x10",
+      "name": "Obsidian Arrow x25",
       "cmd": "#arrowobsidian",
       "prefab": "ArrowObsidian",
-      "cost": 8,
-      "amount": 10
+      "cost": 20,
+      "amount": 25
     },
     {
-      "name": "Silver Arrow x10",
+      "name": "Silver Arrow x25",
       "cmd": "#arrowsilver",
       "prefab": "ArrowSilver",
-      "cost": 8,
-      "amount": 10
+      "cost": 20,
+      "amount": 25
     },
     {
       "name": "Crystal Battleaxe",
@@ -1702,11 +1738,11 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "T4 · Plains"
     },
     {
-      "name": "Needle Arrow x10",
+      "name": "Needle Arrow x25",
       "cmd": "#arrowneedle",
       "prefab": "ArrowNeedle",
-      "cost": 11,
-      "amount": 10
+      "cost": 28,
+      "amount": 25
     },
     {
       "name": "Blackmetal Atgeir",
@@ -1727,11 +1763,11 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1255
     },
     {
-      "name": "Bolt Blackmetal x10",
+      "name": "Bolt Blackmetal x25",
       "cmd": "#boltblackmetal",
       "prefab": "BoltBlackmetal",
-      "cost": 11,
-      "amount": 10
+      "cost": 28,
+      "amount": 25
     },
     {
       "name": "Bomb Blob Tar",
@@ -1786,11 +1822,11 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "T5 · Mistlands"
     },
     {
-      "name": "Carapace Arrow x10",
+      "name": "Carapace Arrow x25",
       "cmd": "#arrowcarapace",
       "prefab": "ArrowCarapace",
-      "cost": 16,
-      "amount": 10
+      "cost": 40,
+      "amount": 25
     },
     {
       "name": "Himmin Afl Atgeir",
@@ -1805,11 +1841,11 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1256
     },
     {
-      "name": "Bolt Carapace x10",
+      "name": "Bolt Carapace x25",
       "cmd": "#boltcarapace",
       "prefab": "BoltCarapace",
-      "cost": 16,
-      "amount": 10
+      "cost": 40,
+      "amount": 25
     },
     {
       "name": "Bomb Bile",
@@ -2026,11 +2062,11 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "T6 · Ashlands"
     },
     {
-      "name": "Charred Arrow x10",
+      "name": "Charred Arrow x25",
       "cmd": "#arrowcharred",
       "prefab": "ArrowCharred",
-      "cost": 28,
-      "amount": 10
+      "cost": 70,
+      "amount": 25
     },
     {
       "name": "Berzerkr Axe",
@@ -2057,11 +2093,11 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1276
     },
     {
-      "name": "Bolt Charred x10",
+      "name": "Bolt Charred x25",
       "cmd": "#boltcharred",
       "prefab": "BoltCharred",
-      "cost": 28,
-      "amount": 10
+      "cost": 70,
+      "amount": 25
     },
     {
       "name": "Bomb Blob Lava",
@@ -2184,11 +2220,11 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1276
     },
     {
-      "name": "Turret Bolt Flametal x10",
+      "name": "Turret Bolt Flametal x25",
       "cmd": "#turretboltflametal",
       "prefab": "TurretBoltFlametal",
-      "cost": 28,
-      "amount": 10
+      "cost": 70,
+      "amount": 25
     },
     {
       "type": "section",
@@ -3613,137 +3649,137 @@ window.VALHEIM_TWITCH_STORE = {
       "title": "Arrows & bolts"
     },
     {
-      "name": "Blood Gold Arrow x10",
+      "name": "Blood Gold Arrow x25",
       "cmd": "#arrowbloodgold",
       "prefab": "ArrowBloodGold",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Bronze Arrow x10",
+      "name": "Bronze Arrow x25",
       "cmd": "#arrowbronze",
       "prefab": "ArrowBronze",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Carapace Arrow x10",
+      "name": "Carapace Arrow x25",
       "cmd": "#arrowcarapace",
       "prefab": "ArrowCarapace",
-      "cost": 16,
-      "amount": 10
+      "cost": 40,
+      "amount": 25
     },
     {
-      "name": "Charred Arrow x10",
+      "name": "Charred Arrow x25",
       "cmd": "#arrowcharred",
       "prefab": "ArrowCharred",
-      "cost": 28,
-      "amount": 10
+      "cost": 70,
+      "amount": 25
     },
     {
-      "name": "Fire Arrow x10",
+      "name": "Fire Arrow x25",
       "cmd": "#arrowfire",
       "prefab": "ArrowFire",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Flint Arrow x10",
+      "name": "Flint Arrow x25",
       "cmd": "#arrowflint",
       "prefab": "ArrowFlint",
-      "cost": 1,
-      "amount": 10
+      "cost": 2,
+      "amount": 25
     },
     {
-      "name": "Frost Arrow x10",
+      "name": "Frost Arrow x25",
       "cmd": "#arrowfrost",
       "prefab": "ArrowFrost",
-      "cost": 8,
-      "amount": 10
+      "cost": 20,
+      "amount": 25
     },
     {
-      "name": "Iron Arrow x10",
+      "name": "Iron Arrow x25",
       "cmd": "#arrowiron",
       "prefab": "ArrowIron",
-      "cost": 6,
-      "amount": 10
+      "cost": 15,
+      "amount": 25
     },
     {
-      "name": "Needle Arrow x10",
+      "name": "Needle Arrow x25",
       "cmd": "#arrowneedle",
       "prefab": "ArrowNeedle",
-      "cost": 11,
-      "amount": 10
+      "cost": 28,
+      "amount": 25
     },
     {
-      "name": "Obsidian Arrow x10",
+      "name": "Obsidian Arrow x25",
       "cmd": "#arrowobsidian",
       "prefab": "ArrowObsidian",
-      "cost": 8,
-      "amount": 10
+      "cost": 20,
+      "amount": 25
     },
     {
-      "name": "Poison Arrow x10",
+      "name": "Poison Arrow x25",
       "cmd": "#arrowpoison",
       "prefab": "ArrowPoison",
-      "cost": 6,
-      "amount": 10
+      "cost": 15,
+      "amount": 25
     },
     {
-      "name": "Silver Arrow x10",
+      "name": "Silver Arrow x25",
       "cmd": "#arrowsilver",
       "prefab": "ArrowSilver",
-      "cost": 8,
-      "amount": 10
+      "cost": 20,
+      "amount": 25
     },
     {
-      "name": "Wood Arrow x10",
+      "name": "Wood Arrow x25",
       "cmd": "#arrowwood",
       "prefab": "ArrowWood",
-      "cost": 1,
-      "amount": 10
+      "cost": 2,
+      "amount": 25
     },
     {
-      "name": "Bolt Blackmetal x10",
+      "name": "Bolt Blackmetal x25",
       "cmd": "#boltblackmetal",
       "prefab": "BoltBlackmetal",
-      "cost": 11,
-      "amount": 10
+      "cost": 28,
+      "amount": 25
     },
     {
-      "name": "Bolt Blood Gold x10",
+      "name": "Bolt Blood Gold x25",
       "cmd": "#boltbloodgold",
       "prefab": "BoltBloodGold",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Bolt Bone x10",
+      "name": "Bolt Bone x25",
       "cmd": "#boltbone",
       "prefab": "BoltBone",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Bolt Carapace x10",
+      "name": "Bolt Carapace x25",
       "cmd": "#boltcarapace",
       "prefab": "BoltCarapace",
-      "cost": 16,
-      "amount": 10
+      "cost": 40,
+      "amount": 25
     },
     {
-      "name": "Bolt Charred x10",
+      "name": "Bolt Charred x25",
       "cmd": "#boltcharred",
       "prefab": "BoltCharred",
-      "cost": 28,
-      "amount": 10
+      "cost": 70,
+      "amount": 25
     },
     {
-      "name": "Bolt Iron x10",
+      "name": "Bolt Iron x25",
       "cmd": "#boltiron",
       "prefab": "BoltIron",
-      "cost": 6,
-      "amount": 10
+      "cost": 15,
+      "amount": 25
     },
     {
       "type": "section",
@@ -4264,39 +4300,39 @@ window.VALHEIM_TWITCH_STORE = {
       "cost": 1
     },
     {
-      "name": "Turret Bolt x10",
+      "name": "Turret Bolt x25",
       "cmd": "#turretbolt",
       "prefab": "TurretBolt",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Turret Bolt Bloodgold x10",
+      "name": "Turret Bolt Bloodgold x25",
       "cmd": "#turretboltbloodgold",
       "prefab": "TurretBoltBloodgold",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Turret Bolt Bone x10",
+      "name": "Turret Bolt Bone x25",
       "cmd": "#turretboltbone",
       "prefab": "TurretBoltBone",
-      "cost": 4,
-      "amount": 10
+      "cost": 10,
+      "amount": 25
     },
     {
-      "name": "Turret Bolt Flametal x10",
+      "name": "Turret Bolt Flametal x25",
       "cmd": "#turretboltflametal",
       "prefab": "TurretBoltFlametal",
-      "cost": 28,
-      "amount": 10
+      "cost": 70,
+      "amount": 25
     },
     {
-      "name": "Turret Bolt Wood x10",
+      "name": "Turret Bolt Wood x25",
       "cmd": "#turretboltwood",
       "prefab": "TurretBoltWood",
-      "cost": 1,
-      "amount": 10
+      "cost": 2,
+      "amount": 25
     }
   ],
   "armor": [
@@ -8959,7 +8995,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Glow Worm",
-      "cmd": "#glowworm",
+      "cmd": "#luminouslarva",
       "prefab": "GlowWorm",
       "cost": 92
     },
@@ -9879,7 +9915,7 @@ window.VALHEIM_TWITCH_STORE = {
     },
     {
       "name": "Glow Worm",
-      "cmd": "#glowworm",
+      "cmd": "#luminouslarva",
       "prefab": "GlowWorm",
       "cost": 92
     },
